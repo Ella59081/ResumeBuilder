@@ -1,13 +1,9 @@
-@font-face {
-    font-family: inter;
-    src: url("../../assets/fonts/Inter-VariableFont_opsz\,wght.ttf");
-}
+
 .about{
     width: 100%;
     display: flex;
     align-items: center;
     padding: 50px 250px 0px;
-    font-family: sans-serif;
 }
 .info{
     display: flex;
